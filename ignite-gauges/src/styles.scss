@@ -1,0 +1,29 @@
+@use "igniteui-angular/theming" as *;
+
+@import "@fontsource/roboto/300.css";
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/500.css";
+@import "@fontsource/roboto/700.css";
+
+@include core($enhanced-accessibility: true);
+@include typography(
+  $font-family: "'Roboto', sans-serif",
+  $type-scale: $bootstrap-type-scale
+);
+
+@include theme(
+  $palette: $light-bootstrap-palette,
+  $schema: $light-bootstrap-schema
+);
+
+html,
+body,
+status-gauge-root {
+  font-family: 'Roboto', sans-serif;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #f8f9fa;
+}
