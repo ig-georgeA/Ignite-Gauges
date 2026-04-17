@@ -57,3 +57,11 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## GitHub Pages deployment
+
+This repository includes a GitHub Actions workflow at `.github/workflows/deploy-pages.yml` that deploys the app to GitHub Pages whenever code is pushed to `main` (or when run manually).
+
+After deployment, the app is available at:
+
+`https://ig-georgeA.github.io/Ignite-Gauges/`
